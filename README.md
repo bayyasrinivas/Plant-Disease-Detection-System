@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Plant Disease Detection System
 
 This project is a web application built to help farmers and gardeners identify plant diseases by analyzing images of plant leaves. It uses a Deep Learning model to classify the disease and provides the user with a prediction.
@@ -80,3 +81,7 @@ Model Format: The trained model is saved in the .keras format.
 Classes: The model is trained to classify 38 different classes, including healthy leaves and various diseases across several plant species.
 
 This README was generated to help you get started. Feel free to update it with more details about your project!
+=======
+# Plant-Disease-Detection-System
+The Plant Disease Detection System uses CNN-based deep learning to identify crop diseases from leaf images with high accuracy. It enables early detection, saves time, reduces human error, and helps farmers take preventive measures. With a user-friendly interface and future IoT/mobile integration, it supports sustainable farming.
+>>>>>>> 624512d7d2a4c71fc7e45f206bd006be00ee6bb7
